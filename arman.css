@@ -1,0 +1,25 @@
+body{
+    font-family: Arial;
+    background-color: lightblue;
+    text-align: center;
+}
+
+@media (max-width:768px){
+    body{
+        background-color: lightgreen;
+    }
+
+    h1{
+        font-size: 24px;
+    }
+}
+
+@media (max-width:480px){
+    body{
+        background-color: lightcoral;
+    }
+
+    h1{
+        font-size: 24px;
+    }
+}
