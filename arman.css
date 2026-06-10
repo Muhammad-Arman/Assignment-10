@@ -1,25 +1,51 @@
-body{
-    font-family: Arial;
-    background-color: lightblue;
-    text-align: center;
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial
 }
 
-@media (max-width:768px){
-    body{
-        background-color: lightgreen;
-    }
-
-    h1{
-        font-size: 24px;
-    }
+nav{
+    background-color: #333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
 }
 
-@media (max-width:480px){
-    body{
-        background-color: lightcoral;
+.logo{
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.menu-icon{
+    color: white;
+    font-size: 24px;
+    display: none;
+}
+
+/* Responsive Design */
+
+@media (max-width: 680px){
+
+    .nav-links{
+        display: none;
     }
 
-    h1{
-        font-size: 24px;
+    .menu-icon{
+        display: block;
     }
-}
+} 
